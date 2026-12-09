@@ -6,13 +6,13 @@
 
 把这句发给你平时用的 AI 助手：
 
-> 请从 https://github.com/askakwok1995-bot/yaya-dance-script/tree/v3.3.0/skills/yaya-dance-script 安装「YAYA 口播」Skill。
+> 请从 https://github.com/askakwok1995-bot/yaya-dance-script/tree/v3.3.1/skills/yaya-dance-script 安装「YAYA 口播」Skill。
 
 仓库是公开的，不需要 GitHub 账号或 ZIP。工具本身需要支持从 GitHub 或本地目录安装 Skill；应安装整个目录，包括 `references/`。如果已经装过旧版，请使用工具支持的更新方式替换同名旧版。
 
 ## 装好以后
 
-第一次没给话题时，Skill 会主动给一句用法和一个例子。给了话题，就只交一版能念的稿子，不附稿外判断、视频编号或参考链接。
+第一次没给话题时，Skill 会主动给一句用法和一个例子。有写稿或改稿请求时，第一行固定为「Yaya 口播文案：」，下一行就是正文。不附稿外判断、视频编号或参考链接。
 
 你也可以直接说：「用 YAYA 口播帮我写一段：孩子一加手就忘脚步，讲给街舞老师听。」发语音或几句零散的想法都行，不用写提示词。觉得不顺口，就接着说「短一点」「开头直接一点」「改成给家长听」。
 
